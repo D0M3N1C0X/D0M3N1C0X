@@ -7,33 +7,39 @@ Italian, based in Kraków. Open to conversations about HR advisory and reward ro
 
 **[Message me on LinkedIn →](https://www.linkedin.com/in/domenico-perroni)** · [Portfolio in 90 seconds](https://d0m3n1c0x.github.io/) · [One-page case studies](https://d0m3n1c0x.github.io/cases/)
 
-### In 30 seconds
+### Six projects, each a deliverable a team would use
 
-- **An attrition model held to account**: tested on quarters it never saw (AUC 0.75, 38% of the next quarter's
-  resignations in its top 10%), audited for fairness, where it found the model's real flaw, and documented as the AI
-  Act asks of a high-risk system; plus survival on tenure and a tool that runs on an HR team's own export.
-  [Case](https://d0m3n1c0x.github.io/cases/hr-people-analytics.html) · [Tool](https://d0m3n1c0x.github.io/hr-people-analytics/tool/)
-- **The EU Pay Transparency Directive, end to end** for an employer in four countries: 12 of 28 categories to justify
-  or remedy, none clear of the 5% line, checked against a known ground truth; rerun on a full year of pay with leavers
-  and joiners, and set against Eurostat. A live Excel model reconciled with Python on 547 checks, a justification
-  register, and a browser tool that runs the assessment on a client's own payroll.
+- **EU Pay Transparency Directive, end to end** for an employer in four countries: 12 of 28 categories to justify or
+  remedy, none clear of the 5% line, checked against a known ground truth and rerun on a full year of pay; a
+  justification register, the Article 7 answer, and a browser tool that runs on a client's own payroll.
   [Case](https://d0m3n1c0x.github.io/cases/pay-transparency-readiness.html) · [Report](https://d0m3n1c0x.github.io/pay-transparency-readiness-kit/) · [Tool](https://d0m3n1c0x.github.io/pay-transparency-readiness-kit/tool/)
-- **The AI Act for an HR function**: twelve AI systems classified, one to stop now, seven high-risk with duties from
-  2 December 2027, and whom to tell under labour law in nine countries; tested against the Commission's own examples, with the in-house model's provider file.
-  [Tool](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/) · [Report](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/)
-- **Twenty-three pre-release checks on Italian payslips** under four collective agreements (retail, engineering,
-  hospitality, logistics): INPS rates, sick pay and the employer's top-up, income tax, severance and pay in lieu of
-  notice; 69 of 69 planted errors found, no false alarms; run on a whole year against nine misconfigured payroll
-  engines, with the one blind spot on record; in a browser tool where payroll files never leave the computer.
-  [Tool](https://d0m3n1c0x.github.io/controlli-cedolini/strumento/) · [Report](https://d0m3n1c0x.github.io/controlli-cedolini/)
+- **The AI Act for an HR function**: twelve systems classified, one to stop now, seven high-risk; the questions tested
+  against the Commission's own 21 examples, the in-house model's provider file, and whom to tell in nine countries.
+  [Case](https://d0m3n1c0x.github.io/cases/ai-act-hr-readiness.html) · [Tool](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/) · [Report](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/)
+- **Engagement survey to action**: team scores against who resigned (16.8% in the lowest quarter of teams, 7.3% in
+  the highest), key drivers with bootstrap stability, and whether the action plan worked against a comparison group.
+  [Case](https://d0m3n1c0x.github.io/cases/engagement-survey-analytics.html) · [Dashboard](https://d0m3n1c0x.github.io/engagement-survey-analytics/) · [Tool](https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/)
+- **Twenty-three pre-release checks on Italian payslips** under four collective agreements: 69 of 69 planted errors
+  found, no false alarms; a whole year against nine misconfigured payroll engines, with the one blind spot on record;
+  the same payslips feed the pay-transparency kit.
+  [Case](https://d0m3n1c0x.github.io/cases/controlli-cedolini.html) · [Tool](https://d0m3n1c0x.github.io/controlli-cedolini/strumento/) · [Report](https://d0m3n1c0x.github.io/controlli-cedolini/)
+- **People budget in four countries**: what an employee really costs, last year's overrun explained, next year under
+  scenarios, and a forecast tested on the past: 4.4% off nine months ahead, against 6.4% for the budget.
+  [Case](https://d0m3n1c0x.github.io/cases/workforce-cost-model.html) · [Memo](https://d0m3n1c0x.github.io/workforce-cost-model/) · [Simulator](https://d0m3n1c0x.github.io/workforce-cost-model/simulator/)
+- **An attrition model held to account**: tested on quarters it never saw (AUC 0.75), audited for fairness, documented
+  as the AI Act asks of a high-risk system, with survival on tenure and a tool that runs on an HR team's own export.
+  [Case](https://d0m3n1c0x.github.io/cases/hr-people-analytics.html) · [Report](https://d0m3n1c0x.github.io/hr-people-analytics/) · [Tool](https://d0m3n1c0x.github.io/hr-people-analytics/tool/)
+
+The six share one discipline: **6,738 figures computed twice**, in Python and in a live spreadsheet, and checked
+against each other on every change; every rule with its source; every limit written down.
 
 Day job: HR advisory for the Italian market in Amazon's pan-European HR services, 150–180 employee cases a week with a
 95% satisfaction rating.
 
 <table>
 <tr><td width="50%"><a href="https://github.com/D0M3N1C0X/pay-transparency-readiness-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/pay-transparency-readiness-kit/main/site-assets/cover-dark.png"><img alt="Ready for the EU Pay Transparency Directive? 12 of 28 categories, none clear of the 5% line; 8 of 12 still flagged on a full year; Milan 3.4 times Italy's figure, yet inside its sectors." src="https://raw.githubusercontent.com/D0M3N1C0X/pay-transparency-readiness-kit/main/site-assets/cover-light.png" width="100%"></picture></a></td><td width="50%"><a href="https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/ai-act-hr-readiness-kit/main/site-assets/cover-dark.png"><img alt="Which of HR's AI systems are high-risk, and what do they owe? 8 of 21 Commission cases the first questions got wrong, now all agree; 3 of 21 provider duties the in-house model meets." src="https://raw.githubusercontent.com/D0M3N1C0X/ai-act-hr-readiness-kit/main/site-assets/cover-light.png" width="100%"></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/D0M3N1C0X/engagement-survey-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/engagement-survey-analytics/main/site-assets/cover-dark.png"><img alt="What the survey says, and whether acting on it worked" src="https://raw.githubusercontent.com/D0M3N1C0X/engagement-survey-analytics/main/site-assets/cover-light.png" width="100%"></picture></a></td><td width="50%"><a href="https://github.com/D0M3N1C0X/controlli-cedolini"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/controlli-cedolini/main/site-assets/cover-dark.png"><img alt="Payroll checks before the payslips go out" src="https://raw.githubusercontent.com/D0M3N1C0X/controlli-cedolini/main/site-assets/cover-light.png" width="100%"></picture></a></td></tr>
-<tr><td width="50%"><a href="https://github.com/D0M3N1C0X/workforce-cost-model"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/workforce-cost-model/main/site-assets/cover-dark.png"><img alt="What will next year's people cost be? €192.9M in FY2027, a fair 90% range of €184.4M to €207.0M; the forecast 4.4% off nine months ahead when run through FY2026." src="https://raw.githubusercontent.com/D0M3N1C0X/workforce-cost-model/main/site-assets/cover-light.png" width="100%"></picture></a></td><td width="50%"><a href="https://github.com/D0M3N1C0X/hr-people-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/hr-people-analytics/main/site-assets/cover-dark.png"><img alt="Who leaves, and whether a model may say who: people analytics" src="https://raw.githubusercontent.com/D0M3N1C0X/hr-people-analytics/main/site-assets/cover-light.png" width="100%"></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/D0M3N1C0X/engagement-survey-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/engagement-survey-analytics/main/site-assets/cover-dark.png"><img alt="What the survey says, and whether acting on it worked: 16.8% resigned in the lowest-scoring quarter of teams against 7.3% in the highest; the action plan checked against a comparison group." src="https://raw.githubusercontent.com/D0M3N1C0X/engagement-survey-analytics/main/site-assets/cover-light.png" width="100%"></picture></a></td><td width="50%"><a href="https://github.com/D0M3N1C0X/controlli-cedolini"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/controlli-cedolini/main/site-assets/cover-dark.png"><img alt="Catch payroll errors before the client does: 69 of 69 planted errors found with no false alarms; 6 of 6 misconfigured rules flagged from their first month." src="https://raw.githubusercontent.com/D0M3N1C0X/controlli-cedolini/main/site-assets/cover-light.png" width="100%"></picture></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/D0M3N1C0X/workforce-cost-model"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/workforce-cost-model/main/site-assets/cover-dark.png"><img alt="What will next year's people cost be? €192.9M in FY2027, a fair 90% range of €184.4M to €207.0M; the forecast 4.4% off nine months ahead when run through FY2026." src="https://raw.githubusercontent.com/D0M3N1C0X/workforce-cost-model/main/site-assets/cover-light.png" width="100%"></picture></a></td><td width="50%"><a href="https://github.com/D0M3N1C0X/hr-people-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/hr-people-analytics/main/site-assets/cover-dark.png"><img alt="Why people leave, and whether a model may say who: AUC 0.75 on quarters the model never saw, 77 of 100 hires still here after a year." src="https://raw.githubusercontent.com/D0M3N1C0X/hr-people-analytics/main/site-assets/cover-light.png" width="100%"></picture></a></td></tr>
 </table>
 
 ### All projects
