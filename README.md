@@ -1,4 +1,4 @@
-<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 6,738 figures reconciled between Python and Excel, 12 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
+<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 7,488 figures reconciled between Python and Excel, 14 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
 
 ## Domenico Perroni
 
@@ -7,7 +7,7 @@ Italian, based in Kraków. Open to conversations about HR advisory and reward ro
 
 **[Message me on LinkedIn →](https://www.linkedin.com/in/domenico-perroni)** · [Portfolio in 90 seconds](https://d0m3n1c0x.github.io/) · [One-page case studies](https://d0m3n1c0x.github.io/cases/) · [Read them as one story](https://d0m3n1c0x.github.io/cases/one-organisation.html)
 
-### Six projects, each a deliverable a team would use
+### Six projects to start with, each a deliverable a team would use
 
 - **EU Pay Transparency Directive, end to end** for an employer in four countries: 12 of 28 categories to justify or
   remedy, none clear of the 5% line, checked against a known ground truth and rerun on a full year of pay; a
@@ -30,8 +30,9 @@ Italian, based in Kraków. Open to conversations about HR advisory and reward ro
   as the AI Act asks of a high-risk system, with survival on tenure and a tool that runs on an HR team's own export.
   [Case](https://d0m3n1c0x.github.io/cases/hr-people-analytics.html) · [Report](https://d0m3n1c0x.github.io/hr-people-analytics/) · [Tool](https://d0m3n1c0x.github.io/hr-people-analytics/tool/)
 
-The six share one discipline: **6,738 figures computed twice**, in Python and in a live spreadsheet, and checked
-against each other on every change; every rule with its source; every limit written down.
+They share one discipline with the rest of the portfolio: **7,488 figures computed twice** across nine repositories,
+in Python and in a live spreadsheet, and checked against each other on every change; every rule with its source; every limit
+written down.
 
 Day job: HR advisory for the Italian market in Amazon's pan-European HR services, 150–180 employee cases a week with a
 95% satisfaction rating.
@@ -51,6 +52,8 @@ Day job: HR advisory for the Italian market in Amazon's pan-European HR services
 - [ai-act-hr-readiness-kit](https://github.com/D0M3N1C0X/ai-act-hr-readiness-kit) — HR's AI systems under the AI Act: what each owes, from when, and whom to tell · [tool](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/tool/) · [report](https://d0m3n1c0x.github.io/ai-act-hr-readiness-kit/)
 - [where-pay-transparency-bites](https://github.com/D0M3N1C0X/where-pay-transparency-bites) — the gender pay gap inside sectors for all 27 Member States, in R and Quarto · [article](https://d0m3n1c0x.github.io/where-pay-transparency-bites/) · [dashboard](https://d0m3n1c0x.github.io/where-pay-transparency-bites/dashboard/) · [working paper, DOI](https://doi.org/10.5281/zenodo.23645870)
 - [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model) — people costs in Italy, Poland, Germany and Spain, a budget variance, five scenarios, the outlook after October, a headcount plan, and the forecast tested against last year · [memo](https://d0m3n1c0x.github.io/workforce-cost-model/) · [simulator](https://d0m3n1c0x.github.io/workforce-cost-model/simulator/)
+- [strategic-workforce-plan](https://github.com/D0M3N1C0X/strategic-workforce-plan) — who stays over three years, how many hires close the gap and what they cost, for the same four-country employer · [report](https://d0m3n1c0x.github.io/strategic-workforce-plan/) · [scenario tool](https://d0m3n1c0x.github.io/strategic-workforce-plan/tool/)
+- [recruiting-funnel-analytics](https://github.com/D0M3N1C0X/recruiting-funnel-analytics) — a year of the applicant tracking system: where candidates are lost, adverse impact at every stage, and which channels bring people who stay, at what cost · [report](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/) · [tool](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/)
 - [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) — who leaves and whether a model may say who: out-of-time validation, a fairness audit and AI Act model card, survival on tenure, the pay gap · [report](https://d0m3n1c0x.github.io/hr-people-analytics/) · [tool](https://d0m3n1c0x.github.io/hr-people-analytics/tool/) · [model card](https://github.com/D0M3N1C0X/hr-people-analytics/blob/main/docs/model_card.md)
 - [engagement-survey-analytics](https://github.com/D0M3N1C0X/engagement-survey-analytics) — what an engagement survey says, whether it tells who will leave (team by team only) and whether the action plan worked, checked against a comparison group · [dashboard](https://d0m3n1c0x.github.io/engagement-survey-analytics/) · [tool](https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/)
 
@@ -62,7 +65,7 @@ Day job: HR advisory for the Italian market in Amazon's pan-European HR services
 
 - [controlli-cedolini](https://github.com/D0M3N1C0X/controlli-cedolini) — twenty-three pre-release checks on Italian payslips under four collective agreements: INPS rates, absences and top-ups, income tax, severance and pay in lieu of notice, a whole year tested · [tool](https://d0m3n1c0x.github.io/controlli-cedolini/strumento/) · [report](https://d0m3n1c0x.github.io/controlli-cedolini/)
 - [excel-twin](https://github.com/D0M3N1C0X/excel-twin) — the small Python library that proves a spreadsheet's formulas reproduce a Python model
-- [job-search-agent](https://github.com/D0M3N1C0X/job-search-agent) — a job search run as a data pipeline, with explainable fit scoring
+- [job-search-agent](https://github.com/D0M3N1C0X/job-search-agent) — a job search run as a data pipeline, with explainable fit scoring checked on 160 hand-labelled postings · [dashboard](https://d0m3n1c0x.github.io/job-search-agent/demo/) · [case](https://d0m3n1c0x.github.io/cases/job-search-agent.html)
 
 **Media education and public history**
 
