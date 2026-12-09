@@ -5,7 +5,7 @@
 **HR advisor who builds the analysis HR runs on** — reward, EU pay transparency, the AI Act at work, people analytics.
 Italian, based in Kraków. Open to conversations about HR advisory and reward roles in Europe, relocation included.
 
-**[Message me on LinkedIn →](https://www.linkedin.com/in/domenico-perroni)** · [Portfolio in 90 seconds](https://d0m3n1c0x.github.io/) · [One-page case studies](https://d0m3n1c0x.github.io/cases/) · [Read them as one story](https://d0m3n1c0x.github.io/cases/one-organisation.html)
+**[Message me on LinkedIn →](https://www.linkedin.com/in/domenico-perroni)** · [Portfolio in 90 seconds](https://d0m3n1c0x.github.io/) · [One-page case studies](https://d0m3n1c0x.github.io/cases/) · [See them as one system](https://d0m3n1c0x.github.io/map/) · [Read them as one story](https://d0m3n1c0x.github.io/cases/one-organisation.html)
 
 ### Six projects to start with, each a deliverable a team would use
 
