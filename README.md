@@ -1,4 +1,4 @@
-<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 7,488 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
+<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 9,761 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
 
 ## Domenico Perroni
 
@@ -14,7 +14,7 @@ Italian, based in Kraków. Open to conversations about HR advisory and reward ro
 **Abroadway finds real jobs for your CV across Europe, in your browser.** Postings come straight from the job boards
 of 307 European employers, are scored against the CV with rules anyone can read, and come with what the salary is
 really worth in each city. No account, nothing to install, and the CV never leaves the page. Underneath is an engine
-with 386 offline tests, its scoring checked on 160 hand-labelled postings.
+with 590 offline tests, its scoring checked on 160 hand-labelled postings.
 **[Find jobs for your CV →](https://d0m3n1c0x.github.io/job-search-agent/app/)** · [The site](https://d0m3n1c0x.github.io/job-search-agent/index.en.html) · [Repository](https://github.com/D0M3N1C0X/job-search-agent) · [Case](https://d0m3n1c0x.github.io/cases/job-search-agent.html)
 
 ### Eight projects to start with, each a deliverable a team would use
@@ -48,7 +48,7 @@ with 386 offline tests, its scoring checked on 160 hand-labelled postings.
   change grade, so the weights are agreed before anyone looks at pay.
   [Brief](https://d0m3n1c0x.github.io/job-architecture-and-levelling/brief.pdf) · [Report](https://d0m3n1c0x.github.io/job-architecture-and-levelling/) · [Level a role](https://d0m3n1c0x.github.io/job-architecture-and-levelling/level.html)
 
-They share one discipline with the rest of the portfolio: **7,488 figures computed twice** across nine repositories,
+They share one discipline with the rest of the portfolio: **9,761 figures computed twice** across eleven repositories,
 in Python and in a live spreadsheet, and checked against each other on every change; every rule with its source; every limit
 written down.
 
