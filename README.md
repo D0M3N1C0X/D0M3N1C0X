@@ -1,4 +1,4 @@
-<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 9,761 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
+<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 9,824 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
 
 ## Domenico Perroni
 
@@ -48,7 +48,7 @@ with 590 offline tests, its scoring checked on 160 hand-labelled postings.
   change grade, so the weights are agreed before anyone looks at pay.
   [Brief](https://d0m3n1c0x.github.io/job-architecture-and-levelling/brief.pdf) · [Report](https://d0m3n1c0x.github.io/job-architecture-and-levelling/) · [Level a role](https://d0m3n1c0x.github.io/job-architecture-and-levelling/level.html)
 
-They share one discipline with the rest of the portfolio: **9,761 figures computed twice** across eleven repositories,
+They share one discipline with the rest of the portfolio: **9,824 figures computed twice** across eleven repositories,
 in Python and in a live spreadsheet, and checked against each other on every change; every rule with its source; every limit
 written down.
 
