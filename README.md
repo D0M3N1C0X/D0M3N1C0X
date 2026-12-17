@@ -1,4 +1,4 @@
-<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 9,824 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
+<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 11,020 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
 
 ## Domenico Perroni
 
@@ -43,12 +43,12 @@ with 590 offline tests, its scoring checked on 160 hand-labelled postings.
   a truth only a simulation holds. Only 115 of 3,443 people are persuadable, offering the plan to everyone loses about
   €1.2 million, and the pilot reads its own picks at −11.4 points where the truth is −6.2: confirm before scaling.
   [Brief](https://d0m3n1c0x.github.io/retention-uplift/) · [Report](https://github.com/D0M3N1C0X/retention-uplift/blob/HEAD/reports/findings.md) · [Tool](https://d0m3n1c0x.github.io/retention-uplift/tool/)
-- **A job architecture on the EU guidelines' 14 subfactors**: 36 roles in 7 grades of equal value, 3 too close to a
-  break to call, bias tests on the evaluation plan itself and a live Excel model; with equal weights 25 of 36 roles
-  change grade, so the weights are agreed before anyone looks at pay.
-  [Brief](https://d0m3n1c0x.github.io/job-architecture-and-levelling/brief.pdf) · [Report](https://d0m3n1c0x.github.io/job-architecture-and-levelling/) · [Level a role](https://d0m3n1c0x.github.io/job-architecture-and-levelling/level.html)
+- **A job architecture on the EU guidelines' own plan**: 36 roles in 7 grades of equal value, levelled against the
+  guidelines' level descriptions; one level either way can move 22 of them, so the committee knows where to start,
+  and with equal weights 24 of 36 change grade, so the weights are agreed before anyone looks at pay.
+  [Brief](https://d0m3n1c0x.github.io/job-architecture-and-levelling/brief.pdf) · [Report](https://d0m3n1c0x.github.io/job-architecture-and-levelling/) · [Level a role](https://d0m3n1c0x.github.io/job-architecture-and-levelling/tool/)
 
-They share one discipline with the rest of the portfolio: **9,824 figures computed twice** across eleven repositories,
+They share one discipline with the rest of the portfolio: **11,020 figures computed twice** across eleven repositories,
 in Python and in a live spreadsheet, and checked against each other on every change; every rule with its source; every limit
 written down.
 
@@ -74,7 +74,7 @@ Day job: HR advisory for the Italian market in Amazon's pan-European HR services
 - [strategic-workforce-plan](https://github.com/D0M3N1C0X/strategic-workforce-plan) — who stays over three years, how many hires close the gap and what they cost, for the same four-country employer · [report](https://d0m3n1c0x.github.io/strategic-workforce-plan/) · [scenario tool](https://d0m3n1c0x.github.io/strategic-workforce-plan/tool/)
 - [recruiting-funnel-analytics](https://github.com/D0M3N1C0X/recruiting-funnel-analytics) — a year of the applicant tracking system: where candidates are lost, adverse impact at every stage, and which channels bring people who stay, at what cost · [report](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/) · [tool](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/)
 - [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) — who leaves and whether a model may say who: out-of-time validation, a fairness audit and AI Act model card, survival on tenure, the pay gap · [report](https://d0m3n1c0x.github.io/hr-people-analytics/) · [tool](https://d0m3n1c0x.github.io/hr-people-analytics/tool/) · [model card](https://github.com/D0M3N1C0X/hr-people-analytics/blob/main/docs/model_card.md)
-- [job-architecture-and-levelling](https://github.com/D0M3N1C0X/job-architecture-and-levelling) — 36 roles levelled on the EU guidelines' 14 subfactors into grades of equal value, with bias tests on the plan and a live Excel model · [report](https://d0m3n1c0x.github.io/job-architecture-and-levelling/) · [level a role](https://d0m3n1c0x.github.io/job-architecture-and-levelling/level.html)
+- [job-architecture-and-levelling](https://github.com/D0M3N1C0X/job-architecture-and-levelling) — 36 roles levelled on the EU guidelines' 14 subfactors into grades of equal value, with bias tests on the plan and a live Excel model · [report](https://d0m3n1c0x.github.io/job-architecture-and-levelling/) · [level a role](https://d0m3n1c0x.github.io/job-architecture-and-levelling/tool/)
 - [retention-uplift](https://github.com/D0M3N1C0X/retention-uplift) — whom a stay plan keeps: uplift models on a simulated randomised pilot, checked against the hidden truth, and the confirmatory wave it needs · [brief](https://d0m3n1c0x.github.io/retention-uplift/) · [tool](https://d0m3n1c0x.github.io/retention-uplift/tool/) · [model card](https://github.com/D0M3N1C0X/retention-uplift/blob/HEAD/docs/model_card.md)
 - [engagement-survey-analytics](https://github.com/D0M3N1C0X/engagement-survey-analytics) — what an engagement survey says, whether it tells who will leave (team by team only) and whether the action plan worked, checked against a comparison group · [dashboard](https://d0m3n1c0x.github.io/engagement-survey-analytics/) · [tool](https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/)
 
