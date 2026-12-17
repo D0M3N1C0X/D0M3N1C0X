@@ -1,4 +1,4 @@
-<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 9,824 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
+<a href="https://github.com/D0M3N1C0X/d0m3n1c0x.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-dark.png"><img alt="Domenico Perroni: HR advisory, people analytics, reward. 11,020 figures reconciled between Python and Excel, 16 projects to open live." src="https://raw.githubusercontent.com/D0M3N1C0X/d0m3n1c0x.github.io/main/site-assets/cover-light.png" width="100%"></picture></a>
 
 ## Domenico Perroni
 
@@ -44,12 +44,12 @@ as labelled.
   a truth only a simulation holds. Only 115 of 3,443 people are persuadable, offering the plan to everyone loses about
   €1.2 million, and the pilot reads its own picks at −11.4 points where the truth is −6.2: confirm before scaling.
   [Brief](https://d0m3n1c0x.github.io/retention-uplift/) · [Report](https://github.com/D0M3N1C0X/retention-uplift/blob/HEAD/reports/findings.md) · [Tool](https://d0m3n1c0x.github.io/retention-uplift/tool/)
-- **A job architecture on the EU guidelines' 14 subfactors**: 36 roles in 7 grades of equal value, 3 too close to a
-  break to call, bias tests on the evaluation plan itself and a live Excel model; with equal weights 25 of 36 roles
-  change grade, so the weights are agreed before anyone looks at pay.
+- **A job architecture on the EU guidelines' own plan**: 36 roles in 7 grades of equal value, levelled against the
+  guidelines' level descriptions; one level either way can move 22 of them, so the committee knows where to start,
+  and with equal weights 24 of 36 change grade, so the weights are agreed before anyone looks at pay.
   [Brief](https://d0m3n1c0x.github.io/job-architecture-and-levelling/brief.pdf) · [Report](https://d0m3n1c0x.github.io/job-architecture-and-levelling/) · [Level a role](https://d0m3n1c0x.github.io/job-architecture-and-levelling/tool/)
 
-They share one discipline with the rest of the portfolio: **9,824 figures computed twice** across eleven repositories,
+They share one discipline with the rest of the portfolio: **11,020 figures computed twice** across eleven repositories,
 in Python and in a live spreadsheet, and checked against each other on every change. Agreement proves they are consistent, not that they are right, so
 the methods are also tested on data where the answer is known; every rule with its source; every limit written down.
 
