@@ -9,10 +9,10 @@ Italian, based in Kraków. Open to conversations about HR advisory and reward ro
 
 ### Abroadway, the project I am building for real users
 
-<a href="https://d0m3n1c0x.github.io/job-search-agent/app/"><img src="https://raw.githubusercontent.com/D0M3N1C0X/job-search-agent/main/site-assets/cover.svg" alt="Abroadway finds you a job abroad. Real jobs from over 650 European employers, and what each salary is really worth." width="100%"></a>
+<a href="https://d0m3n1c0x.github.io/job-search-agent/app/"><img src="https://raw.githubusercontent.com/D0M3N1C0X/job-search-agent/main/site-assets/cover.svg" alt="Abroadway finds you a job abroad. Real jobs from over 800 European employers, and what each salary is really worth." width="100%"></a>
 
 **Abroadway finds real jobs for your CV across Europe, in your browser.** Postings come straight from the job boards
-of over 650 European employers, are scored against the CV with rules anyone can read, and come with what the salary is
+of over 800 European employers, are scored against the CV with rules anyone can read, and come with what the salary is
 really worth in each city. No account, nothing to install, and the CV never leaves the page. Underneath is an engine
 with over 700 offline tests, its scoring checked on 160 synthetic postings labelled by hand: 21 of the 30 held out scored
 as labelled.
