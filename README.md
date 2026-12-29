@@ -42,7 +42,7 @@ Real openings from over 1,000 European employers, updated every night and scored
 ### How I work
 
 I build with an AI coding assistant, and the commit history says so. What I own is the question, the method and the
-check. **11,020 figures are computed twice** across eleven repositories, in Python and in a live spreadsheet, and checked
+check. **Over 11,000 figures are computed twice** across eleven repositories, in Python and in a live spreadsheet, and checked
 against each other on every change. Agreement proves they are consistent, not that they are right, so the methods are also
 tested on data where the answer is known. Each repository keeps a register of what was verified, what wasn't, and what was
 corrected.
